@@ -1,158 +1,121 @@
-<div align="center">
+<!--
+  Profile README for Dhana Shekhar. It mirrors the portfolio at https://dhana10.github.io:
+  same content and the same Midnight & Mint design. Each graphic in /assets has a dark and a
+  light version, and GitHub shows the one that matches the viewer's theme.
+-->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=120&lines=Hey+there!+I'm+Dhana+%F0%9F%91%8B;AI+Engineer+%7C+DevOps+%7C+SRE;Building+Intelligent+Infrastructure+on+Azure+%E2%98%81%EF%B8%8F)](https://git.io/typing-svg)
+<p><a href="https://dhana10.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-light.svg" alt="Dhana Shekhar. Open to Gen AI &amp; Agentic AI Engineer roles. I build AI agents that do real work, safely. I'm Dhana Shekhar, an AI Engineer who delivers AI agents, Generative AI and machine learning for FinTech and healthcare, building RAG assistants and MCP-connected agents on Azure, AWS and GCP that cut manual work and keep companies compliant. New York City · Agents · RAG · MCP · Azure AI Engineer certified."></picture></a></p>
 
-<br/>
+<p align="center">
+  <a href="https://dhana10.github.io/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-resume-light.svg"><img src="assets/btn-resume-light.svg" alt="Download Resume"></picture></a>
+  <a href="https://dhana10.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg"><img src="assets/btn-portfolio-light.svg" alt="Visit Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/dhana-shekhar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:dhanashekhar520@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-mail-light.svg"><img src="assets/btn-mail-light.svg" alt="Email"></picture></a>
+  <a href="https://twitter.com/Dhanashekhar10"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-x-light.svg"><img src="assets/btn-x-light.svg" alt="X / Twitter"></picture></a>
+</p>
 
-![Azure AI Engineer](https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Engineer_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-&nbsp;
-![Open To Work](https://img.shields.io/badge/Open%20To-Opportunities-22c55e?style=for-the-badge&logo=handshake&logoColor=white)
+<br>
 
-<br/><br/>
+<p><a href="https://dhana10.github.io/#about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/title-about-light.svg"><img src="assets/title-about-light.svg" alt="About"></picture></a></p>
 
-[![Portfolio](https://img.shields.io/badge/🔗_Visit_My-Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://dhana10.github.io/)
+I'm a **Senior AI Engineer at National Datacare**, modernizing a senior-care FinTech platform on Azure. I built the **internal AI platform on AKS** that developers use to ship AI agents, and production AI apps like Compliance Engine, Product Assistant, Project Assistant and the Throughline incident co-pilot.
 
-</div>
+Before that, I was an **AI Engineer at Capital One**, building a GenAI banking platform with RAG and multi-agent workflows on AWS, and a **Machine Learning Engineer at Cigna**, shipping patient-outcome models and MLOps pipelines under HIPAA. That mix is why my agents come with **evaluations, guardrails and human approval gates**, not just a good demo.
 
----
+I partner with product, engineering, operations, risk and compliance teams to turn business problems into **secure, scalable AI products running in production**.
 
-## 🧠 About Me
+<p><a href="https://dhana10.github.io/#about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/facts-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/facts-light.svg"><img src="assets/facts-light.svg" alt="Role: Senior AI Engineer. Focus: AI agents · RAG · MCP. Experience: 4+ years in AI/ML. Domains: FinTech · Banking · Healthcare. Cloud: Azure · AWS · GCP. Certified: Azure AI Engineer."></picture></a></p>
 
-```yaml
-name       : Dhana Shekhar
-role       : AI Engineer + Infrastructure/SRE
-company    : National Datacare (NDC)
-stack      : Azure · AKS · ArgoCD · Claude AI · Python · .NET
-education  : MS Data Analytics · BTech Artificial Intelligence
-superpower : Building AI agents that keep production calm 🤖
-```
+<br>
 
-- 🏗️ Running **Azure Kubernetes Service (AKS)** in production with GitOps via ArgoCD
-- 🤖 Shipping **AI-powered multi-agent systems** using Claude AI
-- 🌐 Bridging the gap between **AI Engineering** and **Platform Infrastructure**
-- 🔐 Managing enterprise API gateway with **Kong Konnect** on AKS
-- 🎯 Background in **Data Engineering** (~4 years) now focused on Cloud + AI
+<p><a href="https://dhana10.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg"><img src="assets/skills-light.svg" alt="Skills &amp; toolkit. Agentic AI: Model Context Protocol (MCP), LangGraph, CrewAI, Google ADK, Multi-agent workflows, Tool calling, n8n. LLMs &amp; RAG: GPT, Claude, RAG, Vector databases, LangChain, Hugging Face, Transformers. Evals &amp; safety: LLM evaluation, Guardrails, Prompt-injection defense, Human-in-the-loop, PII/PHI redaction, HIPAA. Machine learning: Scikit-learn, XGBoost, LightGBM, TensorFlow, PyTorch, SHAP / LIME, Time series. Cloud: Azure AI Foundry, AKS, Container Apps, Service Bus, AWS Bedrock, SageMaker, Lambda, GCP Vertex AI, Cloudflare Workers. MLOps &amp; DevOps: MLflow, Apache Airflow, Docker, Kubernetes, Terraform, Bicep, GitHub Actions, Argo CD. Data engineering: ETL pipelines, Data lakehouse, OLTP / OLAP, Azure Data Factory, AWS Glue, Snowflake. Languages &amp; frameworks: Python, SQL, Java, R, C++, Linux, FastAPI, Flask, Django, Spring Boot. Dev tools &amp; collaboration: Claude Code, Cursor, Grok Build, GitHub Copilot, Codex, GitHub, Linear, Slack, Microsoft Teams, Jira."></picture></a></p>
 
----
+<br>
 
-## 🚀 Featured Projects
+<p><a href="https://dhana10.github.io/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/title-experience-light.svg"><img src="assets/title-experience-light.svg" alt="Experience"></picture></a></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+<p><a href="https://dhana10.github.io/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/job-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/job-1-light.svg"><img src="assets/job-1-light.svg" alt="Senior AI Engineer at National Datacare, Mar 2026 — Present (current role). Senior-care FinTech platform on Azure · AI applications, platform infrastructure, legacy migration and data pipelines. Tools: AKS, Azure AI Foundry, RAG, MCP, LangGraph, Google ADK, KEDA, Terraform, Argo CD."></picture></a></p>
 
-### 🔥 Throughline — AI Incident Co-Pilot
-> *Your SRE team's AI brain during outages*
+- **Internal AI platform:** built on Azure Kubernetes Service (AKS) so developers can build and ship AI agents and AI products, with self-service building blocks for RAG, vector search, MCP tool access and agent frameworks (Google ADK, LangGraph).
+- **Compliance Engine:** an AI application (Python and LLMs on Azure AI Foundry) that checks senior living communities' documents against regulatory requirements and flags gaps before regulators review them.
+- **Product Assistant:** a GenAI RAG assistant that indexes the documentation for Compliance Engine, Engagement & Enablement and the Resident Fund Management System (RFMS) into a vector database, so customers get accurate answers on how to use each product.
+- **Project Assistant:** connects LLMs through MCP to GitHub, Linear, Microsoft Teams, Slack and Datadog Bits AI SRE, helping developers get architecture answers, plan work and troubleshoot issues.
+- **Throughline:** an event-driven AI incident co-pilot that ingests webhooks from GitHub, Azure Monitor and Aikido and writes grounded incident summaries; backed by 33 automated tests and running in production.
 
-Ingests webhooks from **GitHub**, **Azure Monitor** & **Aikido** — then narrates what's happening in plain English using **Claude AI**. Deployed on AKS with GitOps.
+<details>
+<summary><b>5 more highlights</b></summary>
 
-![Claude AI](https://img.shields.io/badge/Claude_AI-orange?style=flat-square)
-![AKS](https://img.shields.io/badge/AKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Kong](https://img.shields.io/badge/Kong-003459?style=flat-square&logo=kong&logoColor=white)
-![HTMX](https://img.shields.io/badge/HTMX-36C?style=flat-square)
+- **Production-ready LLM features:** automated evaluations in GitHub Actions that block changes which lower answer quality, plus guardrails that stop prompt injection, redact secrets, require human approval for write actions and log every tool call.
+- **GPU model serving:** Python inference services on dedicated AKS GPU node pools, autoscaled with KEDA on queue depth and Prometheus metrics, with scale-to-zero so costly GPU capacity follows real demand.
+- **Infrastructure delivery:** Terraform, Bicep and Helm through GitHub Actions (OIDC to Azure, no stored secrets) and Argo CD GitOps, with CodeRabbit AI review and Aikido security scans on every pull request.
+- **Legacy migration:** moved significant workloads from an on-premises Visual FoxPro and .NET 4.8 system to 13 Azure-native .NET 10 Aspire services (676 APIs) through phased cutovers, health checks and rollback plans.
+- **Data pipelines:** Python and SQL pipelines that bring client data in through SFTP and APIs to Azure databases (OLTP) and a data lakehouse (OLAP), giving analytics teams clean, query-ready data without slowing production.
 
-✅ 33 passing tests &nbsp; ✅ Production live &nbsp; ✅ Demo approved
+</details>
 
-  </td>
-  <td width="50%" valign="top">
+<br>
 
-### 🗺️ Cloud Atlas — Azure Knowledge Graph
-> *Google Maps, but for your cloud estate*
+<p><a href="https://dhana10.github.io/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/job-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/job-2-light.svg"><img src="assets/job-2-light.svg" alt="AI Engineer at Capital One, Jun 2024 — Mar 2026. Finance &amp; banking · AWS. Tools: GPT, LangChain, RAG, CrewAI, LangGraph, MCP, n8n, AWS Glue."></picture></a></p>
 
-Interactive knowledge graph that maps **all Azure resources** and their relationships using **React Flow** + **Azure Resource Graph**. Full design document produced.
+- **GenAI banking intelligence platform:** led development for customer query automation, financial document parsing and compliance validation using GPT APIs, LangChain and Hugging Face Transformers.
+- **RAG pipelines:** integrated LangChain with vector databases to make answers to customer queries more accurate and relevant.
+- **Multi-agent workflows:** used CrewAI and LangGraph to orchestrate financial compliance tasks and document automation.
+- **MCP proof of concept:** piloted multi-agent orchestration to automate compliance checks and document workflows in financial operations.
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![React Flow](https://img.shields.io/badge/React_Flow-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![ARG](https://img.shields.io/badge/Azure_Resource_Graph-0078D4?style=flat-square)
+<details>
+<summary><b>3 more highlights</b></summary>
 
-  </td>
-  </tr>
-</table>
+- **n8n proof of concept:** automated KYC and claims verification workflows connected to external APIs, reducing manual processing time.
+- **AI-assisted development:** used GitHub Copilot to speed up Python scripting, SQL optimization and workflow automation, and built a Cursor proof of concept for AI-assisted debugging and collaborative coding.
+- **Data & analytics:** built ETL pipelines with AWS Glue, S3 and Lambda for structured and unstructured banking data, and applied descriptive analytics and text summarization to unstructured financial records.
 
-### 🌐 TechTrak LLC — AI-Powered Website
-> *Modern web presence with AI baked in*
+</details>
 
-Full website rebuild for a contamination-control company — clean **HTML/CSS/JS**, no frameworks, with planned **AI chatbot** + room visualization feature.
+<br>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![AI](https://img.shields.io/badge/AI_Features-Planned-blueviolet?style=flat-square)
+<p><a href="https://dhana10.github.io/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/job-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/job-3-light.svg"><img src="assets/job-3-light.svg" alt="Machine Learning Engineer at Cigna, Jan 2022 — Dec 2023. Healthcare · patient outcome prediction, risk scoring and early disease detection · Azure. Tools: PyTorch, XGBoost, MLflow, Airflow, AKS, FastAPI, HIPAA."></picture></a></p>
 
----
+- Built and deployed ML pipelines with Scikit-learn, XGBoost, LightGBM, TensorFlow and PyTorch for patient-outcome prediction, risk scoring and early disease detection.
+- Analyzed ICU vitals and longitudinal patient records with Prophet, ARIMA and TFT, enabling predictive interventions and better resource allocation.
+- Ran MLOps end to end with MLflow, Docker, Kubernetes (AKS) and Apache Airflow for reproducibility, automated retraining and scalable deployment, with Azure infrastructure automated in Terraform.
 
-## 🛠️ Tech Stack
+<details>
+<summary><b>3 more highlights</b></summary>
 
-**AI & Machine Learning**
+- Served models through FastAPI APIs integrated with hospital EHR systems, delivering real-time patient risk scores and alerts.
+- Applied HIPAA safeguards (PII/PHI redaction, adversarial testing, human-in-the-loop review) and explainability with SHAP, LIME and PDP to support clinician trust and audit compliance.
+- Built ETL pipelines with Azure Data Factory, SQL and Snowflake, and Power BI and Plotly dashboards for patient outcomes and hospital KPIs.
 
-![Claude AI](https://img.shields.io/badge/Claude_AI-Anthropic-FF6B35?style=flat-square)
-![Azure AI](https://img.shields.io/badge/Azure_AI_Services-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+</details>
 
-**Cloud & Infrastructure**
+<br>
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes_AKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Kong](https://img.shields.io/badge/Kong_Konnect-003459?style=flat-square&logo=kong&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<p><a href="https://dhana10.github.io/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/steps-light.svg"><img src="assets/steps-light.svg" alt="How I build AI agents: 01 · Ground: Give it the right context. RAG and vector search over real documents, so answers come from sources, not guesses. 02 · Equip: Give it safe tools. MCP tool access and agent frameworks like LangGraph and Google ADK, with clear, narrow permissions. 03 · Supervise: Keep a human in the loop. Guardrails against prompt injection, secrets redacted, and human approval before any write action. 04 · Measure: Evaluate honestly. Automated evaluations in CI that block changes which lower answer quality. 05 · Ship: Deploy like software. GitOps, infrastructure as code, and AI review plus security scans on every pull request."></picture></a></p>
 
-**Backend & Databases**
+<br>
 
-![.NET](https://img.shields.io/badge/.NET_Aspire-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+<p><a href="https://dhana10.github.io/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg"><img src="assets/work-light.svg" alt="Selected work. Statement Pilot (Agentic AI): AI bank statement automation for about 9,000 corporate bank accounts. It uses bank APIs and SFTP first and browser automation only as a fallback, sends MFA and one-time-code checks to a human review queue, and keeps credentials only as Azure Key Vault references. Built with Python, FastAPI, React, Claude, Azure. Featured project. Throughline (Agentic · MCP): AI incident assistant. It groups alerts from GitHub, Azure Monitor and Aikido into one incident view and uses Claude to write plain-English summaries grounded in those alerts, with extra context from GitHub MCP and Aikido MCP. 33 passing tests. Built with Python, Claude, MCP, HTMX, AKS. Professional work · National Datacare. Product &amp; Project Assistants (RAG · MCP): Two LLM assistants. Product Assistant answers customers from product docs indexed in a vector database (RAG). Project Assistant connects LLMs through MCP to GitHub, Linear, Microsoft Teams, Slack and Datadog Bits AI SRE to help developers plan and troubleshoot. Built with RAG, Vector database, MCP. Professional work · National Datacare."></picture></a></p>
 
-**Frontend**
+<p><a href="https://dhana10.github.io/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-oss-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/title-oss-light.svg"><img src="assets/title-oss-light.svg" alt="Open-source projects"></picture></a></p>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTMX](https://img.shields.io/badge/HTMX-36C?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p><a href="https://github.com/Dhana10/leap-gen-insights"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/oss-1-light.svg"><img src="assets/oss-1-light.svg" alt="Leap Gen Insights (TypeScript): A generative-AI insights application that surfaces trends and answers from data through an interactive, modern web interface." width="50%"></picture></a><a href="https://github.com/Dhana10/Image-Caption-Generetor-using-LSTM-and-CNN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/oss-2-light.svg"><img src="assets/oss-2-light.svg" alt="Image Caption Generator (Python): Deep-learning model that generates natural-language captions for images, combining a CNN feature extractor with an LSTM language decoder." width="50%"></picture></a></p>
 
----
+<p><a href="https://github.com/Dhana10/Smart-Suveillance-and-Alert-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/oss-3-light.svg"><img src="assets/oss-3-light.svg" alt="Smart Surveillance &amp; Alert (Python): Computer-vision surveillance system that monitors a live feed, detects anomalies, and raises real-time alerts for security scenarios." width="50%"></picture></a><a href="https://github.com/Dhana10/AgroHub.AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/oss-4-light.svg"><img src="assets/oss-4-light.svg" alt="AgroHub.AI (Python): An AI platform for agriculture — applying machine learning to help with crop and farming decisions and make expert guidance more accessible." width="50%"></picture></a></p>
 
-## 📊 Most Used Languages
+<br>
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhana10&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-</div>
+<p><a href="https://dhana10.github.io/#credentials"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credentials-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/credentials-light.svg"><img src="assets/credentials-light.svg" alt="Education &amp; certifications. Certifications: Azure AI Engineer Associate (Microsoft Certified); Database Programming with SQL (Oracle). Education: Master of Science, Management, Data Analytics (Indiana Wesleyan University · Jan 2024 – Aug 2025); Bachelor of Technology, Artificial Intelligence (Vidya Jyoti Institute of Technology · Jul 2018 – May 2022)."></picture></a></p>
 
----
+<br>
 
-## 🏅 Certifications
+<p><a href="https://dhana10.github.io/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-light.svg"><img src="assets/contact-light.svg" alt="Let's build something. Get in touch. I'm looking for Generative AI and Agentic AI Engineer roles. If your team is putting AI agents into production, I'd love to talk."></picture></a></p>
 
-<div align="center">
+<p align="center">
+  <a href="mailto:dhanashekhar520@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"><img src="assets/btn-email-light.svg" alt="Email"></picture></a>
+  <a href="https://dhana10.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" alt="Portfolio"></picture></a>
+  <a href="https://dhana10.github.io/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-cv-light.svg"><img src="assets/btn-cv-light.svg" alt="Résumé"></picture></a>
+  <a href="https://www.linkedin.com/in/dhana-shekhar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-in-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-in-light.svg"><img src="assets/btn-in-light.svg" alt="LinkedIn"></picture></a>
+  <a href="https://twitter.com/Dhanashekhar10"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-tw-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-tw-light.svg"><img src="assets/btn-tw-light.svg" alt="X / Twitter"></picture></a>
+</p>
 
-| Certification | Issuer | Level |
-|---|---|---|
-| ☁️ Azure AI Engineer Associate | Microsoft | Associate |
-
-</div>
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-dhana10.github.io-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dhana10.github.io/)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-dhanashekhar520@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanashekhar520@gmail.com)
-&nbsp;
-[![Phone](https://img.shields.io/badge/Phone-%2B1--414--394--7203-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+14143947203)
-
-</div>
-
----
-
-<div align="center">
-
-*"Infrastructure is boring until it's not. AI makes it interesting again."* 🚀
-
-</div>
+<p align="center"><sub>This profile mirrors my portfolio at <a href="https://dhana10.github.io/">dhana10.github.io</a>.</sub></p>
